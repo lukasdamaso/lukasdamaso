@@ -1,7 +1,3 @@
-# Hola, soy Lukas
-
-Ingeniero de Software. Trabajo con Python, Java y JavaScript.
-
 ## 📈 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lukasdamaso&show_icons=true&theme=radical)
