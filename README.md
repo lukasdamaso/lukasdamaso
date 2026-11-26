@@ -4,4 +4,4 @@
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=lukasdamaso&layout=compact&theme=radical)
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=lukasdamaso&theme=radical&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+![Racha de contribuciones](streak.svg)
