@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="140" viewBox="0 0 860 140">
   <style>.n{font:700 40px sans-serif;fill:#fb6e8b} .l{font:400 16px sans-serif;fill:#e4e2e2}</style>
   <rect width="860" height="140" rx="10" fill="#141321" stroke="#e4e2e2" stroke-opacity="0.2"/>
-  <g transform="translate(60, 0)"><text x="0" y="58" class="n">410</text><text x="0" y="90" class="l">Contribuciones totales</text></g><g transform="translate(340, 0)"><text x="0" y="58" class="n">0</text><text x="0" y="90" class="l">Racha actual (días)</text></g><g transform="translate(620, 0)"><text x="0" y="58" class="n">5</text><text x="0" y="90" class="l">Racha más larga (días)</text></g>
+  <g transform="translate(60, 0)"><text x="0" y="58" class="n">414</text><text x="0" y="90" class="l">Contribuciones totales</text></g><g transform="translate(340, 0)"><text x="0" y="58" class="n">1</text><text x="0" y="90" class="l">Racha actual (días)</text></g><g transform="translate(620, 0)"><text x="0" y="58" class="n">5</text><text x="0" y="90" class="l">Racha más larga (días)</text></g>
 </svg>
